@@ -1,0 +1,422 @@
+{
+  "a3ff785daed6fba919e84715726": {
+    "username": "user_6285719574135@s.whatsapp.net",
+    "aliases": [
+      "6285719574135@s.whatsapp.net"
+    ],
+    "money": 27,
+    "limit": 21,
+    "level_cache": 34,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-01T18:28:00.934Z",
+    "updatedAt": "2026-06-07T19:25:10.316Z",
+    "lastClaim": 1780760126446
+  },
+  "ed7dacdf842e486019e869f743e": {
+    "username": "user_6287741034140@s.whatsapp.net",
+    "aliases": [
+      "6287741034140@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 0,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-02T04:37:37.470Z",
+    "updatedAt": "2026-06-02T04:37:37.471Z"
+  },
+  "ed8809489a64780919e87a349a7": {
+    "username": "user_6283193200042@s.whatsapp.net",
+    "aliases": [
+      "6283193200042@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 9,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-02T09:21:25.937Z",
+    "updatedAt": "2026-06-09T14:38:21.850Z"
+  },
+  "b6aaeb208365ca0d19e87abfd7c": {
+    "username": "user_6289616409220@s.whatsapp.net",
+    "aliases": [
+      "6289616409220@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 2,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-02T09:30:56.253Z",
+    "updatedAt": "2026-06-09T01:47:33.789Z"
+  },
+  "45895209bf82887819e880bb241": {
+    "username": "user_6285935116862@s.whatsapp.net",
+    "aliases": [
+      "6285935116862@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 0,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-02T11:15:28.449Z",
+    "updatedAt": "2026-06-02T11:15:28.449Z"
+  },
+  "3b82fdf88d91fb2419e88130d0e": {
+    "username": "user_6281280716847@s.whatsapp.net",
+    "aliases": [
+      "6281280716847@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 1,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-02T11:23:30.446Z",
+    "updatedAt": "2026-06-02T11:23:52.666Z"
+  },
+  "61ede70fa81cfb7d19e8a876d69": {
+    "username": "user_6283173784238@s.whatsapp.net",
+    "aliases": [
+      "6283173784238@s.whatsapp.net"
+    ],
+    "money": 8,
+    "limit": 10,
+    "level_cache": 1,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-02T22:49:51.722Z",
+    "updatedAt": "2026-06-03T04:41:08.592Z",
+    "lastClaim": 1780440591724
+  },
+  "59b4a5a2899fb88119e8ae37bb8": {
+    "username": "user_6281414898959@s.whatsapp.net",
+    "aliases": [
+      "6281414898959@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 4,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-03T00:30:24.696Z",
+    "updatedAt": "2026-06-03T00:31:53.937Z"
+  },
+  "b14b70b1a9dfb9ac19e90ae7394": {
+    "username": "user_status@broadcast",
+    "aliases": [
+      "status@broadcast"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 0,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-04T03:30:12.500Z",
+    "updatedAt": "2026-06-04T03:30:12.500Z"
+  },
+  "012b542a9d8c2ab819e90b35cb9": {
+    "username": "user_136889365446896@lid",
+    "aliases": [
+      "136889365446896@lid"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 0,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-04T03:35:34.329Z",
+    "updatedAt": "2026-06-04T03:35:34.329Z"
+  },
+  "ee344fd68d59bafe19e95c4d6ec": {
+    "username": "user_6285748131542@s.whatsapp.net",
+    "aliases": [
+      "6285748131542@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 2,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-05T03:12:45.804Z",
+    "updatedAt": "2026-06-05T03:21:34.326Z"
+  },
+  "fc3417a69d3aa91419e984831ea": {
+    "username": "user_6289636442372@s.whatsapp.net",
+    "aliases": [
+      "6289636442372@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 1,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-05T14:55:28.746Z",
+    "updatedAt": "2026-06-05T14:56:27.103Z"
+  },
+  "43e36d5dbbadaaa219e9ba74e8e": {
+    "username": "user_6285150720357@s.whatsapp.net",
+    "aliases": [
+      "6285150720357@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 0,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-06T06:38:13.646Z",
+    "updatedAt": "2026-06-06T06:38:13.646Z"
+  },
+  "c6ea83a1bb7a3b1619e9be231f3": {
+    "username": "user_6285373731485@s.whatsapp.net",
+    "aliases": [
+      "6285373731485@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 1,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-06T07:42:32.947Z",
+    "updatedAt": "2026-06-06T07:42:46.331Z"
+  },
+  "0a075ed8a1638a0419ea0742f36": {
+    "username": "user_6288290500979@s.whatsapp.net",
+    "aliases": [
+      "6288290500979@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 1,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-07T05:00:29.366Z",
+    "updatedAt": "2026-06-07T05:01:11.226Z"
+  },
+  "21a99c518c0848b619ea2c6c185": {
+    "username": "user_62895801690106@s.whatsapp.net",
+    "aliases": [
+      "62895801690106@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 0,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-07T15:49:55.205Z",
+    "updatedAt": "2026-06-07T15:49:55.205Z"
+  },
+  "a783ef468784888b19ea56d7b0a": {
+    "username": "user_6285216515404@s.whatsapp.net",
+    "aliases": [
+      "6285216515404@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 3,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-08T04:11:16.106Z",
+    "updatedAt": "2026-06-08T04:18:57.400Z"
+  },
+  "8436b221a0fc7a1719ea71c2cdd": {
+    "username": "user_6281277570801@s.whatsapp.net",
+    "aliases": [
+      "6281277570801@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 0,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-08T12:01:42.109Z",
+    "updatedAt": "2026-06-08T12:01:42.109Z"
+  },
+  "5759487fbbc60aa619eaa300ce0": {
+    "username": "user_6285142251290@s.whatsapp.net",
+    "aliases": [
+      "6285142251290@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 3,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-09T02:22:16.288Z",
+    "updatedAt": "2026-06-09T13:27:27.042Z"
+  },
+  "77200265979d898519eab726e11": {
+    "username": "user_6281347837130@s.whatsapp.net",
+    "aliases": [
+      "6281347837130@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 0,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-09T08:14:23.761Z",
+    "updatedAt": "2026-06-09T08:14:23.761Z"
+  },
+  "967416e989daaa3119eac078d9b": {
+    "username": "user_6281293929124@s.whatsapp.net",
+    "aliases": [
+      "6281293929124@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 1,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-09T10:57:16.699Z",
+    "updatedAt": "2026-06-09T10:57:16.816Z"
+  },
+  "cbea51789877ca6719eac65bf93": {
+    "username": "user_6282130291242@s.whatsapp.net",
+    "aliases": [
+      "6282130291242@s.whatsapp.net"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 0,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2026-06-09T12:40:09.875Z",
+    "updatedAt": "2026-06-09T12:40:09.875Z"
+  }
+}
